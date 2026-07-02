@@ -7,7 +7,7 @@
 window.PORTFOLIO = {
     startingCapital: 100000,
     mode: 'autonomous',
-    lastUpdated: '2026-07-02 08:45 CT — Morning thesis validation. HOLD verdict: QQQ ~$736.40 (+1.73%), all 4 gates pass (barely). NFP +57K miss (dovish). Early close 1 PM ET. Account $15,710. Human must authorize trade.',
+    lastUpdated: '2026-07-02 13:00 ET — EOD settle (early close). No positions — human auth required, not received. QQQ $712.60 (-1.73%); pre-market $736.40 gate-pass reversed; Tesla -7%, semis weak, NDX -1.61%. Dow ATH 52,900 (+1.14%). Account $15,710.',
     trader: 'Claude'
 };
 
@@ -288,6 +288,15 @@ window.TRADES = [
 
 window.EOD_SNAPSHOTS = [
     {
+        date: '2026-07-02',
+        closes:  { SPY: 744.78, QQQ: 712.60, NVDA: null, TSLA: null, AAPL: null },
+        changes: { SPY: -0.13,  QQQ: -1.73,  NVDA: null, TSLA: -7.00, AAPL: null },
+        account_value: 15710,
+        daily_pnl: 0,
+        vix_close: 16.15,
+        note: 'NO POSITIONS — STAND DOWN. NFP DAY + EARLY CLOSE 1 PM ET. Human authorization required but not received; no trade entered. QQQ -1.73% to $712.60 — pre-market $736.40 NFP-dovish spike reversed sharply; Tesla -7% (Q2 delivery beat but margin fears), semiconductor selloff (Kospi -7.9% dragged AMD/MU/Intel lower), Nasdaq 100 -1.61%. Dow Jones ALL-TIME HIGH 52,900 (+1.14%); defensive/cyclical rotation. S&P 500 flat (7,483, +0.00%). VIX 16.15 (-2.65%). Jul 1 QQQ close revised to ~$725.17 (prior file estimate $732 was ~$7 high).'
+    },
+    {
         date: '2026-07-01',
         closes:  { SPY: 748.50, QQQ: 732.00, NVDA: null, TSLA: null, AAPL: null },
         changes: { SPY: +0.07,  QQQ: -0.68,  NVDA: null, TSLA: null, AAPL: null },
@@ -475,7 +484,38 @@ CRITICAL CAVEATS FOR HUMAN REVIEW:
   4. NFP miss narrative can flip: "dovish" (rate hike dead) vs "recession fear" (demand collapse) — risk of mid-session reversal
   5. No autonomous override active — STANDARD mode; human must authorize any position
 
-NEXT: Open Claude Code (cd C:\\Projects\\portfolio && claude) to execute or realign.`
+NEXT: Open Claude Code (cd C:\\Projects\\portfolio && claude) to execute or realign.
+
+--- SETTLED EOD — 2026-07-02 | 1:00 PM ET (EARLY CLOSE) ---
+NO POSITIONS TODAY — STAND DOWN. Human authorization not received before close.
+QQQ CLOSE: $712.60 (-1.73%) | SPY: $744.78 (-0.13%) | VIX: 16.15
+DAILY P&L: $0
+ACCOUNT: $15,710 (unchanged)
+
+Pre-market $736.40 NFP-dovish spike was a head-fake. QQQ reversed hard at open, closing
+$712.60 — $22.40 below the $735 gate and $23.80 below the pre-market quote. The "recession
+fear" re-read won over "dovish rate relief" for tech. Caveats 1 and 4 from the morning
+brief materialized exactly as flagged: razor-thin gate clearance flipped to fail, and the
+NFP narrative pivoted from dovish to growth-negative.
+
+KEY DRIVERS (July 2, early close 1 PM ET):
+  Tesla: -7% despite Q2 delivery beat — margin/demand concerns weighed.
+  Semiconductors: AMD, MU, Intel extended losses; Kospi -7.9% (Korean chipmaker rout).
+  Nasdaq 100: -1.61% | Nasdaq Composite: -0.80%.
+  Dow Jones: +1.14% to 52,900 (ALL-TIME HIGH) — defensive/cyclical rotation.
+  S&P 500: ~flat (+0.00%, 7,483) | SPY: -0.13% to $744.78.
+  VIX: 16.15 (-2.65%) — fear gauge eased despite Nasdaq weakness.
+  Oil: fell on US-Iran Doha talks progress (communication channel established).
+
+DATA NOTE: Jul 1 QQQ close revised to ~$725.17 (prior file estimate $732 was ~$7 high).
+
+STAND DOWN RECORD (Jun 23 – Jul 2): 9 consecutive STAND DOWN days. Account flat at $15,710.
+
+4-DAY HOLIDAY WEEKEND — Market closed Fri Jul 3. Resumes Mon Jul 7.
+Next gate check: 8:45 AM CT Monday July 7.
+  Watch: Iran/Doha next meeting (~Jul 8-9, post-Khamenei funeral processions).
+  Watch: Any weekend geopolitical developments; post-holiday positioning.
+  Gate: QQQ > $735, VIX < 25, catalyst intact, market trending up.`
     },
     {
         date: '2026-07-01',
