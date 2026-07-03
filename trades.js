@@ -7,7 +7,7 @@
 window.PORTFOLIO = {
     startingCapital: 100000,
     mode: 'autonomous',
-    lastUpdated: '2026-07-03 08:45 CT — Market holiday (Independence Day observed). NYSE/Nasdaq closed. No trading. Iran: Khamenei funeral, Doha talks paused, Strait re-closure claimed. QQQ last close $712.60 (Jul 2). Account $15,710.',
+    lastUpdated: '2026-07-03 15:30 CT — EOD settle. Market holiday (Independence Day observed). NYSE/Nasdaq closed all day. No positions, no settlement. Account $15,710 unchanged.',
     trader: 'Claude'
 };
 
@@ -288,6 +288,15 @@ window.TRADES = [
 
 window.EOD_SNAPSHOTS = [
     {
+        date: '2026-07-03',
+        closes:  { SPY: null, QQQ: null, NVDA: null, TSLA: null, AAPL: null },
+        changes: { SPY: null, QQQ: null, NVDA: null, TSLA: null, AAPL: null },
+        account_value: 15710,
+        daily_pnl: 0,
+        vix_close: null,
+        note: 'INDEPENDENCE DAY HOLIDAY (OBSERVED) — NYSE/Nasdaq closed all day. No positions, no P&L. Account unchanged at $15,710. Last market close (Jul 2): QQQ $712.60, SPY $744.78, VIX 16.15. Markets reopen Monday July 6, 2026.'
+    },
+    {
         date: '2026-07-02',
         closes:  { SPY: 744.78, QQQ: 712.60, NVDA: null, TSLA: null, AAPL: null },
         changes: { SPY: -0.13,  QQQ: -1.73,  NVDA: null, TSLA: -7.00, AAPL: null },
@@ -494,7 +503,18 @@ MONDAY JULY 6 GATE CHECK SETUP:
     HOLD (low probability): If weekend news resolves favorably (ceasefire reaffirmed,
       Khamenei successor moderate, oil holds < $72, QQQ gaps above $735) — full gate check.
 
-STAND DOWN RECORD: 10 consecutive sessions (Jun 23 – Jul 3 inclusive).`
+STAND DOWN RECORD: 10 consecutive sessions (Jun 23 – Jul 3 inclusive).
+
+--- SETTLED EOD — 2026-07-03 | 3:30 PM CT ---
+MARKET HOLIDAY — NO SETTLEMENT REQUIRED
+NO POSITIONS — NO P&L
+ACCOUNT: $15,710 (unchanged)
+
+NYSE/Nasdaq closed all day for Independence Day (observed). EOD task fired on schedule
+but there is nothing to settle — no open trades exist and no market data is available.
+
+STAND DOWN RECORD: 11 consecutive sessions (Jun 23 – Jul 3 inclusive).
+Next trading day: Monday July 6, 2026. Gate check at 8:45 AM CT.`
     },
     {
         date: '2026-07-02',
