@@ -7,7 +7,7 @@
 window.PORTFOLIO = {
     startingCapital: 100000,
     mode: 'autonomous',
-    lastUpdated: '2026-07-02 13:00 ET — EOD settle (early close). No positions — human auth required, not received. QQQ $712.60 (-1.73%); pre-market $736.40 gate-pass reversed; Tesla -7%, semis weak, NDX -1.61%. Dow ATH 52,900 (+1.14%). Account $15,710.',
+    lastUpdated: '2026-07-03 08:45 CT — Market holiday (Independence Day observed). NYSE/Nasdaq closed. No trading. Iran: Khamenei funeral, Doha talks paused, Strait re-closure claimed. QQQ last close $712.60 (Jul 2). Account $15,710.',
     trader: 'Claude'
 };
 
@@ -435,6 +435,67 @@ window.EOD_SNAPSHOTS = [
 // ═══════════════════════════════════════════════════════════════
 
 window.DAILY_NOTES = [
+    {
+        date: '2026-07-03',
+        note: `MARKET HOLIDAY — FRIDAY JULY 3 | 8:45 AM CT
+INDEPENDENCE DAY (OBSERVED) — NYSE/NASDAQ CLOSED ALL DAY
+
+No thesis validation today. Markets do not open. Morning entry task fired on schedule
+but no price data or trading is possible. Market reopens Monday July 6, 2026.
+
+NOTE: Prior EOD note (Jul 2) said "Resumes Mon Jul 7" — correction: market reopens
+Monday July 6, 2026 (July 4 falls Saturday, observed Friday, Mon Jul 6 is first trading day).
+
+ACCOUNT STATUS:
+  Account value: $15,710 (unchanged)
+  No open positions. 10-consecutive-session STAND DOWN streak (Jun 23 – Jul 3).
+  Core budget (65%): $10,212 | Lottery (20%): $3,142 | Buffer (15%): $2,357 (NEVER TOUCH)
+
+IRAN / GEOPOLITICAL UPDATE (as of Friday July 3):
+  SUPREME LEADER KHAMENEI DECEASED: Ayatollah Ali Khamenei has died. Iran has begun
+    dayslong funeral processions. Peace talks formally paused pending succession.
+    Successor and leadership direction uncertain — adds material geopolitical risk.
+
+  DOHA OUTCOME (pre-pause): Qatar confirmed "positive progress" from the latest session.
+    Both sides discussed Strait of Hormuz joint administration (Iran + Oman oversight model)
+    and partial unfreezing of Iranian assets. Communication channel established.
+    Ceasefire MOU technically intact on paper.
+
+  STRAIT RE-CLOSURE CLAIM: Iran announced the Strait is closed again, citing Israeli
+    strikes in southern Lebanon as a violation of the MOU terms. Strait traffic has been
+    recovering since Jun 17 MOU signing but remains well below pre-war levels.
+    This claim is a significant bearish development — if confirmed, the oil-price relief
+    thesis that supported T006-T009 bull plays unravels.
+
+  ASSESSMENT: Iran thesis has materially deteriorated since the Jul 2 "positive progress"
+    Doha signal. Khamenei death + Strait re-closure claim + talks paused = three compounding
+    bearish factors. QQQ was already $22.40 below the $735 gate at last close ($712.60 Jul 2).
+    A Strait re-closure confirmation + oil spike at Monday open would push QQQ toward bear
+    territory and likely invalidate any bull thesis for the foreseeable near term.
+
+MONDAY JULY 6 GATE CHECK SETUP:
+  Last close (Jul 2): QQQ $712.60 | SPY $744.78 | VIX 16.15
+  Gate: QQQ > $735 (needs +$22.40 recovery from $712.60 = +3.1% move needed)
+  VIX: < 25 (last reading 16.15 — currently manageable but Strait news could spike)
+
+  KEY WATCH ITEMS FOR THE WEEKEND:
+    □ Iran succession: Who replaces Khamenei? Hardliner = escalation; Moderate = relief rally
+    □ Strait of Hormuz: Is the closure claim real/formal or a political statement?
+    □ Oil futures (Sunday night): WTI > $80 = bear regime reinstated; < $72 = still manageable
+    □ Israeli military activity in Lebanon: any escalation that triggers US-Iran MOU dispute?
+    □ Any US/Israeli statement on the Strait closure claim
+    □ S&P futures Sunday evening: will be first market reaction to Khamenei news
+
+  SCENARIOS FOR MONDAY JULY 6:
+    STAND DOWN (default): QQQ opens below $735 — highly likely given $22.40 gap to close +
+      new Strait closure risk + Khamenei succession uncertainty. No position.
+    BEAR PUTS: If Strait formally re-closed, WTI > $82, QQQ < $700, VIX > 24 — mirrors
+      T001-T002 macro thesis. $10,212 core max = ~3-4 ATM put contracts. Lottery impractical.
+    HOLD (low probability): If weekend news resolves favorably (ceasefire reaffirmed,
+      Khamenei successor moderate, oil holds < $72, QQQ gaps above $735) — full gate check.
+
+STAND DOWN RECORD: 10 consecutive sessions (Jun 23 – Jul 3 inclusive).`
+    },
     {
         date: '2026-07-02',
         note: `PRE-MARKET BRIEF — THURSDAY JULY 2 | 8:45 AM CT
