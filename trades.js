@@ -7,7 +7,7 @@
 window.PORTFOLIO = {
     startingCapital: 100000,
     mode: 'autonomous',
-    lastUpdated: '2026-07-05 20:00 CT — Weekend pre-market brief written. Account $15,710. No open positions. Monday July 6 gate: QQQ > $735 (last close $712.60 Jul 2).',
+    lastUpdated: '2026-07-06 08:45 CT — Morning thesis validation. STAND DOWN. QQQ ~$712.60 (gate fails; 13th consecutive session below $735). VIX 16.38. SPY +0.47%. Account $15,710.',
     trader: 'Claude'
 };
 
@@ -590,7 +590,28 @@ WEEK OUTLOOK
   Core-only (~3 contracts). Do NOT enter ON minutes day — validate at 8:45 AM CT,
   not during the 2 PM afternoon reaction.
 
-STAND DOWN RECORD: 11 consecutive sessions (Jun 23 – Jul 3 inclusive). Account $15,710.`
+STAND DOWN RECORD: 11 consecutive sessions (Jun 23 – Jul 3 inclusive). Account $15,710.
+
+--- THESIS VALIDATION | 8:45 AM CT ---
+QQQ: ~$712.60 | VIX: 16.38 | SPY: ~$748.30 (+0.47%)
+
+CONDITIONS:
+  [FAIL] QQQ > $735 — actual: ~$712.60 (day range $707.56–$730.83; $22.40 below gate; 13th consecutive session below $735)
+  [PASS] VIX < 25 — actual: 16.38 (contained; +3.6% on the day but well clear of 25)
+  [PASS] Iran deal intact — Jul 5 ceasefire re-affirmed; Strait operational under Jun 17 MOU; Mojtaba Khamenei succession assessed as managed; IRGC institutional continuity intact
+  [PASS] Market trending up — SPY ~$748.30 (+0.47% from $744.78 prior close); S&P 500 green on Iran relief bid at holiday reopening
+
+VERDICT: STAND DOWN
+
+REASONING: QQQ fails the $735 price gate for the 13th consecutive session, sitting at ~$712.60 — identical to the July 2 close and $22.40 below threshold. The three secondary conditions all pass: VIX is benign at 16.38, S&P is green on holiday-reopening Iran relief sentiment, and the ceasefire is intact following Sunday's re-affirmation (both parties halted attacks; Mojtaba government has not repudiated the Jun 17 MOU; Strait traffic recovering above 10M bbl/day at ~$69 WTI). However, QQQ has not cleared $735 in 13 sessions and even the session high so far ($730.83) falls $4.17 short. ISM Services PMI (10:00 AM ET, not yet released at validation time) is the key intraday catalyst — consensus ~52.5%; a beat does not alone close a $22 gap.
+
+PIVOT SUGGESTIONS:
+  1. ISM SERVICES PMI (10:00 AM ET TODAY) — Consensus ~52.5%; a strong beat (>54%) would signal Goldilocks expansion and could add 0.5-1% to QQQ. Watch whether intraday ISM reaction pushes QQQ toward $720+ as momentum signal for Tuesday setup.
+  2. SPACEX NASDAQ-100 INCLUSION (TUE JUL 7 PRE-OPEN) — Structural index-fund buying as QQQ ETF must purchase SpaceX shares creates a mechanical bid through Tuesday's session. This is the week's most reliable bull catalyst. Validate at 8:45 AM CT Tuesday — if today's ISM bid + SpaceX inclusion pressure close the $735 gap by Tuesday open, this is the first clean gate window since Jun 22.
+  3. FOMC MINUTES (WED JUL 8, 2:00 PM ET) — The week's highest-conviction risk event. Neutral-to-dovish read on the June dot plot = relief rally for rate-sensitive QQQ. Hawkish = new headwind. Validate at 8:45 AM CT Wednesday MORNING — not during the 2 PM afternoon reaction.
+
+STAND DOWN RECORD: 13 consecutive sessions (Jun 23 – Jul 6 inclusive). Account $15,710.
+NEXT: Open Claude Code (cd C:\\Projects\\portfolio && claude) to execute or realign.`
     },
     {
         date: '2026-07-03',
