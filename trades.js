@@ -7,7 +7,7 @@
 window.PORTFOLIO = {
     startingCapital: 100000,
     mode: 'autonomous',
-    lastUpdated: '2026-07-06 08:45 CT — Morning thesis validation. STAND DOWN. QQQ ~$712.60 (gate fails; 13th consecutive session below $735). VIX 16.38. SPY +0.47%. Account $15,710.',
+    lastUpdated: '2026-07-06 15:30 CT — EOD settlement. No open trades. STAND DOWN (14th consecutive). QQQ $712.60 (flat). VIX 15.81. S&P 500 +0.72%. Account $15,710.',
     trader: 'Claude'
 };
 
@@ -287,6 +287,15 @@ window.TRADES = [
 // ═══════════════════════════════════════════════════════════════
 
 window.EOD_SNAPSHOTS = [
+    {
+        date: '2026-07-06',
+        closes:  { SPY: 750.13, QQQ: 712.60, NVDA: 194.84, TSLA: 394.04, AAPL: 308.74 },
+        changes: { SPY: +0.72,  QQQ: 0.00,   NVDA: -1.40,  TSLA: -7.30,  AAPL: +4.90 },
+        account_value: 15710,
+        daily_pnl: 0,
+        vix_close: 15.81,
+        note: 'NO POSITIONS — STAND DOWN (14th consecutive, Jun 23–Jul 6). QQQ flat at $712.60 despite Nasdaq Composite +1.12% to 26,121 — Mag7 diverged: TSLA -7.3%, NVDA -1.4% dragged Nasdaq-100 while smaller/mid-cap stocks led Composite gains. AAPL +4.9% (outlier). ISM Services PMI June: 54.0 (in-line with 54.3 consensus; slight miss) — prices index -3.6pts to 67.7, employment +3.3pts to 51.2 (back in expansion). Iran ceasefire intact, OPEC+ adding 188K bbl/day Aug, WTI ~$68.80, Brent ~$72.12. Dow record close +0.29% to 53,055.91. S&P 500 +0.72% to 7,537. VIX 15.81 (↓ from 16.15). QQQ intraday range $707.56–$730.83 — gapped to $730 on Iran relief at open, faded on Mag7 selling, closed unchanged. Account $15,710 unchanged.'
+    },
     {
         date: '2026-07-03',
         closes:  { SPY: null, QQQ: null, NVDA: null, TSLA: null, AAPL: null },
@@ -611,7 +620,43 @@ PIVOT SUGGESTIONS:
   3. FOMC MINUTES (WED JUL 8, 2:00 PM ET) — The week's highest-conviction risk event. Neutral-to-dovish read on the June dot plot = relief rally for rate-sensitive QQQ. Hawkish = new headwind. Validate at 8:45 AM CT Wednesday MORNING — not during the 2 PM afternoon reaction.
 
 STAND DOWN RECORD: 13 consecutive sessions (Jun 23 – Jul 6 inclusive). Account $15,710.
-NEXT: Open Claude Code (cd C:\\Projects\\portfolio && claude) to execute or realign.`
+NEXT: Open Claude Code (cd C:\\Projects\\portfolio && claude) to execute or realign.
+
+--- SETTLED EOD — 2026-07-06 | 3:30 PM CT ---
+NO POSITIONS TODAY — STAND DOWN (14th consecutive)
+QQQ CLOSE: $712.60 (0.00%, flat) | SPY: ~$750.13 (+0.72%) | VIX: 15.81
+DAILY P&L: $0
+ACCOUNT: $15,710 (unchanged)
+
+QQQ flat despite Nasdaq Composite +1.12% to 26,121.16 — Mag7 divergence was the story.
+TSLA -7.3% and NVDA -1.4% dragged the Nasdaq-100 lower while smaller/mid-cap Nasdaq
+stocks drove the Composite gain. AAPL +4.9% was the Mag7 outlier to the upside.
+QQQ had a wide intraday range: $707.56–$730.83, spiking to $730 at the open on Iran
+ceasefire re-affirmation and holiday-reopening relief, then fading all session as Mag7
+weakness overwhelmed the geopolitical tailwind.
+
+KEY MARKET DATA (July 6, 2026):
+  ISM Services PMI (June): 54.0 (slight miss vs 54.3 consensus; prices -3.6pts to 67.7;
+    employment +3.3pts to 51.2 — back in expansion). Goldilocks neutral read, not a catalyst.
+  S&P 500: +0.72% to 7,537.43 | Nasdaq Composite: +1.12% to 26,121.16
+  Dow Jones: +0.29% to 53,055.91 (record close)
+  WTI crude: ~$68.80 | Brent: ~$72.12 (OPEC+ adding 188K bbl/day in August)
+  Iran: Ceasefire intact; Strait of Hormuz traffic recovering; Mojtaba government stable.
+  Mag7: TSLA -7.3%, NVDA -1.4%, AAPL +4.9% — "Mag7 delivered $2.2T warning to Wall Street"
+
+GATE STATUS (End of Day):
+  QQQ: $712.60 — still $22.40 below $735 gate (unchanged from July 2 close)
+  14th consecutive session below gate (Jun 23–Jul 6 inclusive)
+
+TOMORROW (TUE JUL 7) — KEY EVENT:
+  SPACEX NASDAQ-100 INCLUSION (PRE-OPEN): SpaceX officially joins the Nasdaq-100.
+  QQQ ETF and all Nasdaq-100 index funds must purchase SpaceX shares = structural
+  mechanical buying pressure on QQQ through the session. Most reliable bull catalyst of
+  the week. Gate check at 8:45 AM CT — if SpaceX buying pressure + Iran relief finally
+  closes the $22.40 gap, Tuesday is first clean gate window since Jun 22.
+  Watch: SPY/QQQ futures Sunday night and early Tuesday pre-market.
+
+STAND DOWN RECORD: 14 consecutive sessions (Jun 23 – Jul 6 inclusive). Account $15,710.`
     },
     {
         date: '2026-07-03',
