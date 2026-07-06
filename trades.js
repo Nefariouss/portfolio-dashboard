@@ -7,7 +7,7 @@
 window.PORTFOLIO = {
     startingCapital: 100000,
     mode: 'autonomous',
-    lastUpdated: '2026-07-03 15:30 CT — EOD settle. Market holiday (Independence Day observed). NYSE/Nasdaq closed all day. No positions, no settlement. Account $15,710 unchanged.',
+    lastUpdated: '2026-07-05 20:00 CT — Weekend pre-market brief written. Account $15,710. No open positions. Monday July 6 gate: QQQ > $735 (last close $712.60 Jul 2).',
     trader: 'Claude'
 };
 
@@ -444,6 +444,154 @@ window.EOD_SNAPSHOTS = [
 // ═══════════════════════════════════════════════════════════════
 
 window.DAILY_NOTES = [
+    {
+        date: '2026-07-06',
+        note: `WEEKEND PRE-MARKET BRIEF — SUNDAY JULY 5 | FOR MONDAY JULY 6, 2026
+Q3 WEEK 2 — HOLIDAY WEEK REOPENING
+
+ACCOUNT STATUS:
+  Account value: $15,710 (unchanged — STAND DOWN 11 consecutive sessions Jun 23–Jul 3)
+  Core budget (65%): $10,212 | Lottery (20%): $3,142 | Buffer (15%): $2,357 (NEVER TOUCH)
+  NOTE: Account at effective buffer level. ~3 core contracts max at ~$3.50 ATM premium.
+        Lottery impractical. Meaningful YOLO sizing requires account rebuild first.
+
+══════════════════════════════════════════════════════
+WEEKEND DEVELOPMENTS — IRAN / GEOPOLITICAL
+══════════════════════════════════════════════════════
+
+SUCCESSION MANAGED:
+  Mojtaba Khamenei (son of Ali Khamenei) has been formally installed as Iran's Supreme
+  Leader following the elder Khamenei's death. Leadership transition assessed as managed —
+  IRGC intact, institutional continuity maintained. Prediction markets: 83% probability
+  Mojtaba leads Iran through year-end 2026.
+
+US-IRAN CEASEFIRE RE-AFFIRMED SUNDAY:
+  Despite continued tensions (Trump threatened Iran with "annihilation" following Iranian
+  strikes on Strait shipping late in the holiday week), both nations reached a NEW agreement
+  Sunday July 5 to halt fighting and reopen the Strait of Hormuz to commercial shipping.
+  This is the primary bullish catalyst for Monday's open.
+
+STRAIT STATUS:
+  Traffic flows recovering: above 10 million barrels/day as of early July.
+  WTI crude holding ~$69/bbl — below the $80 danger zone that would trigger stagflation
+  fears and FOMC rate-hike anxiety. The 60-day MOU from June 17 remains the operative
+  framework; Mojtaba government has not repudiated it.
+
+ASSESSMENT:
+  Iran thesis has stabilized. Mojtaba is in control, ceasefire is re-affirmed, oil is
+  contained at $69. This removes the acute bear catalysts from the Jul 3 brief (succession
+  uncertainty + Strait closure claim). Geopolitical risk reduced but not eliminated —
+  Mojtaba is untested and could pivot to hardliner stance.
+
+══════════════════════════════════════════════════════
+WEEK OF JULY 6–10 — CATALYST CALENDAR
+══════════════════════════════════════════════════════
+
+  Mon Jul  6: ★ ISM SERVICES PMI (JUNE) — 10:00 AM ET
+                Consensus: ~52.5 (expansion). Key signal for growth/inflation balance.
+                Strong print (>54): Goldilocks → QQQ bullish.
+                Weak print (<50): contraction fears → mixed for tech.
+              First session reaction to Iran ceasefire re-affirmation.
+              Prediction markets: 62% probability of higher S&P 500 open.
+
+  Tue Jul  7: ★ SPACEX JOINS NASDAQ-100 (EFFECTIVE PRE-OPEN)
+                SpaceX officially added to Nasdaq-100 index before trading begins.
+                QQQ ETF (and all Nasdaq-100 index funds) must purchase SpaceX shares =
+                structural buying pressure on the index. Creates QQQ bid through session.
+                Bullish for QQQ price level regardless of broader direction.
+
+  Wed Jul  8: ★ FOMC JUNE MEETING MINUTES — 2:00 PM ET
+                First Warsh-led FOMC meeting minutes — key read on hawks vs. doves split
+                and any signal toward July 29-30 FOMC decision.
+                Warsh declined to participate in June dot plot — minutes show how 18 others
+                voted; 9 members projected rate hikes in that meeting.
+                HAWKISH minutes (hike language): QQQ headwind.
+                NEUTRAL/DOVISH minutes: relief rally for rate-sensitive tech.
+
+  Thu Jul  9: PepsiCo earnings (PEP) — consumer bellwether, not a direct QQQ mover.
+              June Existing Home Sales — real estate data, indirect QQQ impact.
+
+  Fri Jul 10: Light calendar. Week direction locked in by FOMC minutes + Iran trajectory.
+
+══════════════════════════════════════════════════════
+MACRO BACKDROP
+══════════════════════════════════════════════════════
+
+  [BULL] US-Iran ceasefire RE-AFFIRMED Sunday — Strait reopened, oil $69 (contained).
+  [BULL] Mojtaba Khamenei succession MANAGED — institutional continuity, IRGC intact.
+  [BULL] SpaceX Nasdaq-100 inclusion (Tue Jul 7) — structural index-fund buying creates QQQ bid.
+  [BULL] Prediction markets: 62% probability of higher S&P 500 open Monday.
+  [BULL] NFP +57K miss (Jul 2) removed FOMC rate-hike urgency — dovish macro backdrop.
+  [BULL] ISM Prices Paid collapsed 73.0 → prior 82.1 — strongest disinflationary signal in months.
+  [BEAR] QQQ $712.60 last close — needs $22.40 rally (+3.1%) to clear $735 gate.
+  [BEAR] Semiconductor selloff: SOX -6.7% holiday week; MU, AMAT, LRCX all fell ~10%.
+         Heavy profit-taking after chips nearly doubled in Q2. Overhang persists.
+  [BEAR] FOMC minutes Wednesday — June meeting had 9/18 members projecting 2026 rate hikes;
+         hawkish tone could reignite hike narrative and compress QQQ multiples.
+  [BEAR] Iran succession untested — Mojtaba hardliner pivot = oil spike risk.
+  [BEAR] QQQ has not cleared $735 gate in 12 consecutive sessions (Jun 22 – present).
+
+══════════════════════════════════════════════════════
+MONDAY JULY 6 — GATE CHECK FRAMEWORK
+══════════════════════════════════════════════════════
+
+LAST CLOSE (Jul 2): QQQ $712.60 | SPY $744.78 | VIX 16.15 | WTI ~$69
+GATE REQUIRED:     QQQ > $735 (+$22.40 / +3.1% from last close)
+                   VIX < 25 | Catalyst intact | S&P futures green
+
+─── SCENARIO A — STAND DOWN (default) ───
+  Trigger: QQQ < $735 at 8:45 AM CT OR VIX > 25
+  Action: Hold $15,710. Write STAND DOWN note. Push. Monitor week catalysts.
+  Rationale: 12 consecutive gate failures. QQQ needs a 3%+ gap-up through holiday
+             weekend chip overhang. Even with Iran relief and SpaceX inclusion bid,
+             gap is large. DEFAULT: STAND DOWN.
+
+─── SCENARIO B — BULL CALLS (Iran relief + SpaceX index bid) ───
+  Trigger: QQQ opens > $735, VIX < 20, WTI < $72, S&P futures clearly green
+  Thesis: Iran ceasefire re-affirmation + SpaceX Nasdaq-100 structural buying creates
+          sustained QQQ bid Monday. Chips stabilize (no follow-through selling).
+  SIZING: Core $10,212 = ~3 contracts at ~$3.50 ATM = ~$1,050 deployed.
+          Impact at this account size is near-negligible — proceed only on clean gate pass.
+  Core strike: QQQ ATM (nearest $1 above open price at 8:45 AM CT)
+  Lottery: IMPRACTICAL ($3,142 budget insufficient for meaningful position)
+  Invalidation: QQQ reverses below $725 within first 30 min.
+
+─── SCENARIO C — BEAR PUTS (chip selloff continuation + Iran reversal) ───
+  Trigger: QQQ < $700, VIX > 22, SOX continuing lower, Strait status disputed
+  Thesis: Post-holiday semiconductor distribution continues; Mojtaba hardliner signal
+          spikes oil and reignites FOMC hike narrative. Mirrors T001-T002 macro logic.
+  SIZING: Core $10,212 = ~3-4 ATM put contracts. Dollar impact negligible.
+  Invalidation: QQQ reclaims $710 within 30 min (SpaceX buying absorbs selling).
+
+──────────────────────────────────────────────────────
+KEY WATCH ITEMS FOR SUNDAY NIGHT / MONDAY MORNING
+──────────────────────────────────────────────────────
+  □ S&P futures Sunday evening — first market reaction to ceasefire re-affirmation
+  □ WTI oil Sunday night — any move from $69; >$75 = bear signal; <$65 = bullish
+  □ Iran/Mojtaba Sunday statements — any ceasefire caveats or hardliner signals
+  □ Chip sector pre-market — MU/AMAT/LRCX stability = key QQQ floor signal
+  □ ISM Services PMI Monday 10 AM ET — surprises move QQQ intraday
+  □ SpaceX inclusion Tuesday pre-open — watch for Monday positioning flows ahead of it
+
+══════════════════════════════════════════════════════
+WEEK OUTLOOK
+══════════════════════════════════════════════════════
+
+  Monday:   STAND DOWN (default). Iran relief rally possible but gate $22 above close.
+  Tuesday:  SpaceX Nasdaq-100 inclusion live — structural QQQ bid. Watch for
+            technical move that finally closes gap to $735 gate.
+  Wednesday: FOMC minutes 2 PM ET — week's highest-conviction risk event.
+  Thursday: Light earnings/data; positioning ahead of Friday.
+  Friday:   Light calendar. Week direction set by FOMC minutes + Iran trajectory.
+
+  KEY SETUP: If Monday-Tuesday Iran relief + SpaceX inclusion drives QQQ above $735,
+  and Wednesday FOMC minutes are neutral-to-dovish → Wednesday MORNING is the week's
+  highest-conviction bull window. Gate: QQQ > $735, VIX < 20, WTI < $72.
+  Core-only (~3 contracts). Do NOT enter ON minutes day — validate at 8:45 AM CT,
+  not during the 2 PM afternoon reaction.
+
+STAND DOWN RECORD: 11 consecutive sessions (Jun 23 – Jul 3 inclusive). Account $15,710.`
+    },
     {
         date: '2026-07-03',
         note: `MARKET HOLIDAY — FRIDAY JULY 3 | 8:45 AM CT
