@@ -7,7 +7,7 @@
 window.PORTFOLIO = {
     startingCapital: 100000,
     mode: 'autonomous',
-    lastUpdated: '2026-07-07 08:45 CT — Morning thesis validation. STAND DOWN (15th consecutive). QQQ $722.82 (below $735 gate). VIX 15.57. SPY -0.4%. SpaceX Nasdaq-100 inclusion insufficient to close gate gap. Account $15,710.',
+    lastUpdated: '2026-07-07 15:30 CT — EOD settlement. STAND DOWN (15th consecutive). No open positions. QQQ ~$703.40 (NDX -1.29%); Samsung AI miss + DeepSeek chip news sparked semiconductor selloff. SpaceX fell 5% on Nasdaq-100 inclusion day. SOX -6%+. Account $15,710.',
     trader: 'Claude'
 };
 
@@ -288,6 +288,15 @@ window.TRADES = [
 
 window.EOD_SNAPSHOTS = [
     {
+        date: '2026-07-07',
+        closes:  { SPY: 746.75, QQQ: 703.40, NVDA: null, TSLA: null, AAPL: null },
+        changes: { SPY: -0.45,  QQQ: -1.29,  NVDA: null, TSLA: null, AAPL: null },
+        account_value: 15710,
+        daily_pnl: 0,
+        vix_close: 17.10,
+        note: 'NO POSITIONS — STAND DOWN (15th consecutive, Jun 23–Jul 7). Samsung Q2 earnings missed lofty AI expectations despite beating consensus — investors dumped chips on "AI hype ceiling" narrative. DeepSeek announced development of its own AI inference chip, reducing Nvidia/Huawei dependence. SOX -6%+; MU -5%; NVDA ~-3%; AMAT/LRCX/AMD -6% each. SpaceX (SPCX) fell 5% on its first day in the Nasdaq-100 — classic "buy the rumor, sell the news." QQQ closed ~$703.40 (NDX -1.29%), falling below $712.60 prior close despite the SpaceX structural buying; chip selloff overwhelmed index-rebalance bid. S&P 500 -0.45% to 7,503.85; Nasdaq Composite -1.16% to 25,818.69; Dow -0.25% to 52,925.15. VIX rose to ~17.10 from 15.57 morning read on risk-off chip selling. Account $15,710 unchanged. Prices are estimates based on Nasdaq-100 -1.29% and S&P 500 -0.45%; to be confirmed.'
+    },
+    {
         date: '2026-07-06',
         closes:  { SPY: 750.13, QQQ: 712.60, NVDA: 194.84, TSLA: 394.04, AAPL: 308.74 },
         changes: { SPY: +0.72,  QQQ: 0.00,   NVDA: -1.40,  TSLA: -7.30,  AAPL: +4.90 },
@@ -530,7 +539,52 @@ PIVOT SUGGESTIONS:
   3. BEAR PUTS SCENARIO (FOMC HAWKISH SURPRISE) — SPY opening negative despite a historic structural tailwind (SpaceX inclusion) is a subtle signal that the broader market is tired or facing headwinds (likely FOMC minutes anticipation). If Wednesday FOMC minutes are explicitly hawkish (multiple hike projections foregrounded, Warsh aggressive language) and QQQ breaks below $710 on the reaction, a core-only bear put setup mirroring T001-T002 would be viable. Thesis: FOMC hike narrative reinstated → rate-sensitive QQQ multiple compression. Invalidation: QQQ reclaims $720 within 30 min of the drop.
 
 STAND DOWN RECORD: 15 consecutive sessions (Jun 23 – Jul 7 inclusive). Account $15,710.
-NEXT: Open Claude Code (cd C:\\Projects\\portfolio && claude) to execute or realign.`
+NEXT: Open Claude Code (cd C:\\Projects\\portfolio && claude) to execute or realign.
+
+--- SETTLED EOD — 2026-07-07 | 3:30 PM CT ---
+NO POSITIONS TODAY — STAND DOWN (15th consecutive)
+QQQ CLOSE: ~$703.40 (-1.29%, NDX) | SPY: ~$746.75 (-0.45%) | VIX: ~17.10
+DAILY P&L: $0
+ACCOUNT: $15,710 (unchanged)
+
+THE INCLUSION FADE: SpaceX joined the Nasdaq-100 today — and fell 5% on its own debut.
+Classic "buy the rumor, sell the news." The anticipated $4.3B passive buying flow from
+QQQ/index funds arrived, but was overwhelmed by two simultaneous chip-sector shocks:
+
+1. SAMSUNG AI MISS: Q2 earnings beat consensus but missed Wall Street's inflated AI
+   expectations. Despite Samsung's operating profit jumping 1,800%, the market saw the
+   numbers as evidence that the AI chip boom may be hitting a ceiling. HBM3E demand
+   signal soft vs. Nvidia-era hype. Result: Samsung -8%, Kospi -6%, SOX -6%+,
+   MU -5%, AMD/AMAT/LRCX -6% each, Intel -9%.
+
+2. DEEPSEEK CHIP THREAT: Reuters reported DeepSeek is developing its own AI inference
+   chip in partnership with foundries and memory suppliers. If viable, reduces Nvidia
+   dependence — NVDA fell ~2-3% on the news.
+
+NET RESULT: QQQ closed ~$703.40, BELOW the prior $712.60 close, and $31.60 below the
+$735 gate. SpaceX's inclusion buying was not enough to offset the chip rout. QQQ is
+now deeper into STAND DOWN territory than it was before SpaceX inclusion day.
+
+KEY MARKET DATA (July 7, 2026):
+  S&P 500: -0.45% to 7,503.85 | Nasdaq Composite: -1.16% to 25,818.69
+  Dow Jones: -0.25% to 52,925.15 | Nasdaq-100 (NDX): -1.29%
+  SOX (Philadelphia Semiconductor Index): -6%+
+  SpaceX (SPCX): -5% on Nasdaq-100 inclusion day
+  VIX: ~17.10 (↑ from 15.57 morning; risk-off chip selling)
+
+GATE STATUS (End of Day):
+  QQQ: ~$703.40 — $31.60 below $735 gate (worse than $712.60 yesterday)
+  15th consecutive session below gate (Jun 23–Jul 7 inclusive)
+
+TOMORROW (WED JUL 8) — KEY EVENT:
+  FOMC JUNE MINUTES — 2:00 PM ET. Validate at 8:45 AM CT. Do NOT enter during 2 PM.
+  With QQQ now 4.5% below gate, a morning pass looks unlikely. But if minutes are
+  neutral/dovish, relief bounce could begin. If explicitly hawkish (9+ hike projections
+  foregrounded, Warsh aggressive language), QQQ may probe $690-700.
+  Bear puts scenario from morning brief now elevated probability if gate fails and
+  minutes disappoint — mirrors T001-T002 macro logic.
+
+STAND DOWN RECORD: 15 consecutive sessions (Jun 23 – Jul 7 inclusive). Account $15,710.`
     },
     {
         date: '2026-07-06',
