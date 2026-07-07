@@ -7,7 +7,7 @@
 window.PORTFOLIO = {
     startingCapital: 100000,
     mode: 'autonomous',
-    lastUpdated: '2026-07-06 15:30 CT — EOD settlement. No open trades. STAND DOWN (14th consecutive). QQQ $712.60 (flat). VIX 15.81. S&P 500 +0.72%. Account $15,710.',
+    lastUpdated: '2026-07-07 08:45 CT — Morning thesis validation. STAND DOWN (15th consecutive). QQQ $722.82 (below $735 gate). VIX 15.57. SPY -0.4%. SpaceX Nasdaq-100 inclusion insufficient to close gate gap. Account $15,710.',
     trader: 'Claude'
 };
 
@@ -453,6 +453,85 @@ window.EOD_SNAPSHOTS = [
 // ═══════════════════════════════════════════════════════════════
 
 window.DAILY_NOTES = [
+    {
+        date: '2026-07-07',
+        note: `PRE-MARKET BRIEF — TUESDAY JULY 7 | 8:45 AM CT
+SPACEX NASDAQ-100 INCLUSION DAY — Q3 WEEK 2
+
+ACCOUNT STATUS:
+  Account value: $15,710 (unchanged — STAND DOWN 14 consecutive sessions Jun 23–Jul 6)
+  Core budget (65%): $10,212 | Lottery (20%): $3,142 | Buffer (15%): $2,357 (NEVER TOUCH)
+  NOTE: Account at effective buffer level. ~3 core contracts max at ~$3.50 ATM premium.
+        Lottery impractical. Meaningful YOLO sizing requires account rebuild first.
+
+══════════════════════════════════════════════════════
+TODAY'S KEY CATALYST — SPACEX NASDAQ-100 INCLUSION
+══════════════════════════════════════════════════════
+
+SpaceX (SPCX) officially joined the Nasdaq-100 effective pre-open today — just 15 trading
+days after its June 12 IPO, the fastest major-index addition in U.S. history. Nasdaq changed
+its inclusion rules in 2026 to allow mega-IPOs ranking in the top 40 eligible Nasdaq companies
+to be added after only 15 trading days.
+
+MECHANICAL BUYING ESTIMATE: $22–27 billion forced across all Nasdaq-100 / Russell 1000
+trackers; ~$4.3 billion from QQQ alone. SpaceX expected weight: ~0.5–0.7% of QQQ.
+SpaceX implied volatility: 92 (3.5× QQQ's IV) — adds volatility exposure to QQQ holders.
+SPCX is trading ~29% below its IPO peak.
+
+══════════════════════════════════════════════════════
+IRAN / GEOPOLITICAL STATUS
+══════════════════════════════════════════════════════
+
+CEASEFIRE EXTENDED (MONDAY JULY 6):
+  US and Iran reached an initial agreement Monday to extend the shaky ceasefire and advance
+  Strait of Hormuz reopening. The June 17 Islamabad MOU framework remains operative.
+  A communications line has been established between US and Iranian military to prevent
+  further escalation incidents.
+
+FRAGILITY WARNING:
+  US military conducted new strikes on Iranian targets over the weekend in response to
+  an Iranian drone attack on a commercial vessel in the Strait. Ceasefire is intact in
+  framework but military incidents are still occurring. Strait traffic is recovering but
+  well below pre-war levels.
+
+MOJTABA STATUS: New Supreme Leader holding; IRGC institutional continuity assessed intact.
+
+ASSESSMENT: Iran thesis remains operative but fragile. Ceasefire extended = no acute
+  escalation catalyst. But ongoing military incidents are a tail risk.
+
+══════════════════════════════════════════════════════
+WEEK AHEAD — CATALYST CALENDAR
+══════════════════════════════════════════════════════
+
+  Tue Jul  7: TODAY — SpaceX Nasdaq-100 inclusion (live at open)
+  Wed Jul  8: ★ FOMC JUNE MEETING MINUTES — 2:00 PM ET
+                9/18 FOMC members projected rate hikes in June meeting.
+                Hawkish minutes = QQQ headwind. Neutral/dovish = relief rally.
+                Validate at 8:45 AM CT Wednesday MORNING — not during 2 PM reaction.
+  Thu Jul  9: PepsiCo earnings (PEP) — consumer bellwether, minor QQQ mover.
+  Fri Jul 10: Light calendar.
+
+--- THESIS VALIDATION | 8:45 AM CT ---
+QQQ: $722.82 (range $718.45–$726.08) | VIX: 15.57 | SPY: $746.79 (~-0.4% from $750.13 prior close)
+
+CONDITIONS:
+  [FAIL] QQQ > $735 — actual: $722.82 ($12.18 below gate; 15th consecutive session below $735)
+  [PASS] VIX < 25 — actual: 15.57 (benign; declining from 15.81 yesterday)
+  [PASS] Iran deal intact — ceasefire extended Monday; Strait reopening underway; MOU framework operative; US-Iran comms line established. Fragile (ongoing drone/strike incidents) but not broken.
+  [FAIL] Market trending up — SPY $746.79 (~-0.4% from $750.13 prior close); S&P 500 opening in the red
+
+VERDICT: STAND DOWN
+
+REASONING: SpaceX's Nasdaq-100 inclusion firing today delivered the anticipated mechanical bid — QQQ rallied ~$10.22 from yesterday's $712.60 close to $722.82, closing roughly $13 of the $22.40 gap to the gate. But $12.18 still separates QQQ from the $735 threshold, and with SPY opening negative (-0.4%), the broad market is providing no tailwind to complete the move. The inclusion catalyst has now fully fired; there is no remaining mechanical buying to rely on through the rest of the session. Iran ceasefire is technically intact (extended Monday with a new comms line) but the pattern of ongoing military incidents (US weekend strikes on Iranian targets) makes it a qualified PASS — the thesis is alive but not clean. With two critical conditions failing and account at effective buffer level, STAND DOWN is the only correct call.
+
+PIVOT SUGGESTIONS:
+  1. FOMC MINUTES WEDNESDAY MORNING (WED JUL 8, 8:45 AM CT GATE CHECK) — The week's highest-conviction setup window. If SpaceX inclusion bid + any afternoon recovery today keeps QQQ above $720 at close, and Wednesday morning futures are green, the $735 gate becomes the narrowest it has been since Jun 22. Key read: if the June dot-plot minutes come in neutral (Warsh's communication style, no forward guidance posture) rather than explicitly hawkish, rate-sensitive QQQ gets relief. Validate at 8:45 AM CT Wednesday — do NOT enter during the 2 PM minutes release window.
+  2. WATCH QQQ EOD TODAY — If QQQ closes above $725 on SpaceX inclusion momentum (high end of today's range), the Wednesday gate becomes a real possibility. If it gives back the gains and closes near $712-715, the 15-session grind resumes and FOMC minutes become a make-or-break for near-term direction.
+  3. BEAR PUTS SCENARIO (FOMC HAWKISH SURPRISE) — SPY opening negative despite a historic structural tailwind (SpaceX inclusion) is a subtle signal that the broader market is tired or facing headwinds (likely FOMC minutes anticipation). If Wednesday FOMC minutes are explicitly hawkish (multiple hike projections foregrounded, Warsh aggressive language) and QQQ breaks below $710 on the reaction, a core-only bear put setup mirroring T001-T002 would be viable. Thesis: FOMC hike narrative reinstated → rate-sensitive QQQ multiple compression. Invalidation: QQQ reclaims $720 within 30 min of the drop.
+
+STAND DOWN RECORD: 15 consecutive sessions (Jun 23 – Jul 7 inclusive). Account $15,710.
+NEXT: Open Claude Code (cd C:\\Projects\\portfolio && claude) to execute or realign.`
+    },
     {
         date: '2026-07-06',
         note: `WEEKEND PRE-MARKET BRIEF — SUNDAY JULY 5 | FOR MONDAY JULY 6, 2026
