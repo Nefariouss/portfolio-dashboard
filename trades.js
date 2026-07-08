@@ -7,7 +7,7 @@
 window.PORTFOLIO = {
     startingCapital: 100000,
     mode: 'autonomous',
-    lastUpdated: '2026-07-07 15:30 CT — EOD settlement. STAND DOWN (15th consecutive). No open positions. QQQ ~$703.40 (NDX -1.29%); Samsung AI miss + DeepSeek chip news sparked semiconductor selloff. SpaceX fell 5% on Nasdaq-100 inclusion day. SOX -6%+. Account $15,710.',
+    lastUpdated: '2026-07-08 08:45 CT — Morning thesis validation. STAND DOWN (16th consecutive). QQQ ~$701 (pre-mkt $699.78; Nasdaq futs -1.19%). Trump declared US-Iran ceasefire OVER at NATO summit — MOU void; US-Iran traded overnight strikes; Brent +5% to $78. FOMC minutes at 2:00 PM ET today. Account $15,710.',
     trader: 'Claude'
 };
 
@@ -289,8 +289,8 @@ window.TRADES = [
 window.EOD_SNAPSHOTS = [
     {
         date: '2026-07-07',
-        closes:  { SPY: 746.75, QQQ: 703.40, NVDA: null, TSLA: null, AAPL: null },
-        changes: { SPY: -0.45,  QQQ: -1.29,  NVDA: null, TSLA: null, AAPL: null },
+        closes:  { SPY: 746.75, QQQ: 709.43, NVDA: null, TSLA: null, AAPL: null },
+        changes: { SPY: -0.45,  QQQ: -1.85,  NVDA: null, TSLA: null, AAPL: null },
         account_value: 15710,
         daily_pnl: 0,
         vix_close: 17.10,
@@ -462,6 +462,119 @@ window.EOD_SNAPSHOTS = [
 // ═══════════════════════════════════════════════════════════════
 
 window.DAILY_NOTES = [
+    {
+        date: '2026-07-08',
+        note: `PRE-MARKET BRIEF — WEDNESDAY JULY 8 | 8:45 AM CT
+Q3 WEEK 2 — FOMC JUNE MINUTES DAY
+
+ACCOUNT STATUS:
+  Account value: $15,710 (unchanged — STAND DOWN 15 consecutive sessions Jun 23–Jul 7)
+  Core budget (65%): $10,212 | Lottery (20%): $3,142 | Buffer (15%): $2,357 (NEVER TOUCH)
+  NOTE: Account at effective buffer level. ~3 core contracts max at ~$3.50 ATM premium.
+        Lottery impractical at this account size.
+
+DATA CORRECTION (Jul 7 close):
+  Prior note estimated QQQ Jul 7 close at ~$703.40 (based on NDX -1.29% estimate).
+  Yahoo Finance confirms actual close: $709.43 (-1.85%). Jul 7 EOD snapshot updated accordingly.
+  Gap to $735 gate was $25.57 at prior close (not $31.60 as previously stated).
+
+══════════════════════════════════════════════════════
+CRITICAL DEVELOPMENT — IRAN CEASEFIRE DECLARED "OVER"
+══════════════════════════════════════════════════════
+
+Trump declared the US-Iran ceasefire "OVER" at the NATO summit in Ankara, citing traded
+strikes overnight. This is the most significant geopolitical development since the June 17
+MOU was signed — the framework that underpinned every bull thesis (T006–T010) is now
+formally void per the US President.
+
+SEQUENCE OF EVENTS (overnight July 7-8):
+  • Iran struck US military installations in Kuwait and Bahrain
+  • US CENTCOM responded by striking 80+ Iranian targets: air defense systems, command &
+    control networks, coastal radar sites, and anti-ship missile capabilities
+  • Trump at NATO summit in Ankara: "The ceasefire is over. They're scum."
+  • Trump noted US negotiators may continue talks but the MOU framework is broken
+  • Strait of Hormuz: attack on Qatari LNG carrier + Saudi oil tanker near the Strait
+    triggered US military response; Strait re-closure risk is now HIGH
+
+OIL & MARKET IMPACT:
+  Brent crude: +5% to ~$78/barrel | WTI: +5.4% to ~$72-73
+  XLE (energy ETF): +2%+ in pre-market
+  XLK (tech ETF): ~-2% pre-market
+  Dow futures: -574 points (-1.08%) at 52,623
+  Nasdaq futures: -348.50 points (-1.19%) at 29,043
+  S&P 500 futures: -64.25 points (-0.85%) at 7,486
+
+══════════════════════════════════════════════════════
+TODAY'S KEY EVENT — FOMC JUNE MEETING MINUTES (2:00 PM ET)
+══════════════════════════════════════════════════════
+
+The June FOMC minutes release at 2:00 PM ET is now a secondary event to the Iran
+re-escalation, but carries its own risk:
+  • June meeting: 9/18 members projected rate hikes (hawkish dot plot)
+  • Warsh withheld his own dot — minutes reveal deliberation behind the split
+  • Key detail: if the 9 hawk-dots are concentrated among non-voting regional presidents,
+    the September hike coalition is smaller than feared → partial relief
+  • Hawkish read (language + voting-member concentration): compounds Iran selloff;
+    QQQ could probe $690-700 range by EOD
+  • Neutral/dovish read: partial QQQ relief from rate narrative, but Iran overhang limits upside
+
+REMINDER: Per established protocol, do NOT enter any position in response to the 2:00 PM
+minutes reaction. Gate check was at 8:45 AM CT — decision is locked at that time.
+
+--- THESIS VALIDATION | 8:45 AM CT ---
+QQQ: ~$701 (pre-mkt $699.78 at 7:26 AM EDT; Nasdaq futures -1.19% from $709.43 prior close)
+VIX: 16.13 (+3.60%, range 15.53–16.64) | S&P futures: -0.85% at 7,486
+
+CONDITIONS:
+  [FAIL] QQQ > $735 — actual: ~$701 (~$34 below gate; 16th consecutive session below $735)
+  [PASS] VIX < 25 — actual: 16.13 (rising on Iran news but well below threshold)
+  [CRITICAL FAIL] Iran deal intact — BROKEN: Trump declared ceasefire "over" at NATO summit;
+    US-Iran traded overnight strikes; Brent +5% to $78; Strait re-closure risk HIGH;
+    June 17 MOU framework that supported T006-T010 is now formally void
+  [FAIL] Market trending up — S&P futures -0.85%, Nasdaq futures -1.19%; market broadly red
+
+VERDICT: STAND DOWN
+
+REASONING: Three of four thesis gates fail, and the Iran condition is not a soft fail but
+a structural break. The ceasefire framework underpinning every bull trade since T006 is now
+formally declared "over" by the US President. US-Iran traded overnight military strikes
+(Iran hit US bases in Kuwait and Bahrain; US struck 80+ Iranian targets). Oil surged 5%
+with Brent near $78 — re-entering territory where inflation/FOMC-hike fears compound
+tech multiple compression. QQQ is ~$34 below the price gate with no catalyst to close
+the gap; the Iran bull thesis that drove QQQ from $689 to $744 is inverted. Even with
+VIX at 16.13 (sole passing gate), STAND DOWN is mandatory.
+
+BEAR PUTS WATCH (building but not triggered):
+  The T001-T002 bear playbook becomes relevant if:
+    □ Strait formally re-closed (official announcement, not just attack incidents)
+    □ WTI breaks above $80 (stagflation/FOMC-hike narrative reinstated)
+    □ VIX spikes above 20-22+
+    □ QQQ breaks below $690
+  Current status: QQQ ~$701 (close, not there), WTI ~$72 (below $80), VIX 16.13 (too low)
+  The bear thesis is directionally correct but not at actionable thresholds today.
+
+PIVOT SUGGESTIONS:
+  1. BEAR PUTS ON STRAIT RE-CLOSURE (WATCH, NOT NOW) — If Iran formally announces Strait
+     closed and WTI spikes above $80 by end of today or tomorrow, the T001-T002 bear
+     playbook reactivates: QQQ ATM puts, core-only, ~3 contracts (~$10,212). The overnight
+     sequence (Iran hitting US bases, US striking 80+ targets, oil +5%) is the most bearish
+     geopolitical development since Jun 10 CPI day that sparked T001. Do NOT enter today
+     without QQQ below $690 and VIX above 20 — let the market confirm the direction.
+  2. FOMC MINUTES TONIGHT REACTION → TOMORROW MORNING (THU JUL 9) — If today's 2:00 PM
+     ET minutes are hawkish (hike language foregrounded, voting-member concentration) AND
+     Iran compounds the selloff, QQQ may close below $690. That sets up Thursday morning
+     as the cleanest bear puts window: Iran broken + FOMC hawkish + QQQ multi-week lows.
+     Validate Thursday at 8:45 AM CT using standard gates (modified for bear direction):
+     QQQ < $690, VIX > 20, Strait status clearly broken, S&P red.
+  3. DO NOT CHASE CALLS — The entire bull thesis structure (Iran peace deal → oil down →
+     rate relief → QQQ rips) is now inverted. Trump's declaration means any QQQ bounce
+     from current levels is a dead-cat, not a relaunch. Do not enter QQQ calls unless
+     Iran re-negotiates AND the MOU is formally reinstated. That takes weeks, not hours.
+     The next call setup, if any, requires a completely new catalyst and a QQQ gate reset.
+
+STAND DOWN RECORD: 16 consecutive sessions (Jun 23 – Jul 8 inclusive). Account $15,710.
+NEXT: Open Claude Code (cd C:\\Projects\\portfolio && claude) to execute or realign.`
+    },
     {
         date: '2026-07-07',
         note: `PRE-MARKET BRIEF — TUESDAY JULY 7 | 8:45 AM CT
