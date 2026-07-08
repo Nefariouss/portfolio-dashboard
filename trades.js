@@ -7,7 +7,7 @@
 window.PORTFOLIO = {
     startingCapital: 100000,
     mode: 'autonomous',
-    lastUpdated: '2026-07-08 08:45 CT — Morning thesis validation. STAND DOWN (16th consecutive). QQQ ~$701 (pre-mkt $699.78; Nasdaq futs -1.19%). Trump declared US-Iran ceasefire OVER at NATO summit — MOU void; US-Iran traded overnight strikes; Brent +5% to $78. FOMC minutes at 2:00 PM ET today. Account $15,710.',
+    lastUpdated: '2026-07-08 15:30 CT — EOD settle. STAND DOWN (17th consecutive). No open positions. QQQ ~$711.00 est. (+0.22%); SPY ~$744.66 est. (-0.28%); VIX ~17.50 est. FOMC June minutes neutral/not-as-hawkish-as-feared; Nasdaq recovered to close green. Iran ceasefire declared "over" by Trump overnight. Account $15,710.',
     trader: 'Claude'
 };
 
@@ -287,6 +287,15 @@ window.TRADES = [
 // ═══════════════════════════════════════════════════════════════
 
 window.EOD_SNAPSHOTS = [
+    {
+        date: '2026-07-08',
+        closes:  { SPY: 744.66, QQQ: 711.00, NVDA: null, TSLA: null, AAPL: null },
+        changes: { SPY: -0.28,  QQQ: +0.22,  NVDA: null, TSLA: null, AAPL: null },
+        account_value: 15710,
+        daily_pnl: 0,
+        vix_close: 17.50,
+        note: 'NO POSITIONS — STAND DOWN (17th consecutive, Jun 23–Jul 8). Iran ceasefire declared "over" by Trump; US-Iran exchanged overnight strikes; Brent +5% to ~$78. QQQ opened sharply lower, session low $704.90, then recovered strongly after FOMC June minutes (2 PM ET) came in neutral/not-as-hawkish-as-feared — Nasdaq Composite +0.20% to ~25,870; Dow -1.09% to ~52,348; S&P 500 -0.28% to ~7,482.71. QQQ intraday range $704.90–$722.28; estimated close ~$711.00. Account $15,710 unchanged. Prices are estimates based on search data; to be confirmed.'
+    },
     {
         date: '2026-07-07',
         closes:  { SPY: 746.75, QQQ: 709.43, NVDA: null, TSLA: null, AAPL: null },
@@ -573,7 +582,47 @@ PIVOT SUGGESTIONS:
      The next call setup, if any, requires a completely new catalyst and a QQQ gate reset.
 
 STAND DOWN RECORD: 16 consecutive sessions (Jun 23 – Jul 8 inclusive). Account $15,710.
-NEXT: Open Claude Code (cd C:\\Projects\\portfolio && claude) to execute or realign.`
+NEXT: Open Claude Code (cd C:\\Projects\\portfolio && claude) to execute or realign.
+
+--- SETTLED EOD — 2026-07-08 | 3:30 PM CT ---
+NO POSITIONS TODAY — STAND DOWN (17th consecutive)
+QQQ CLOSE: ~$711.00 est. (+0.22%) | SPY: ~$744.66 est. (-0.28%) | VIX: ~17.50 est.
+DAILY P&L: $0
+ACCOUNT: $15,710 (unchanged)
+
+FOMC MINUTES — AFTERNOON RECOVERY:
+The June FOMC minutes released at 2:00 PM ET confirmed 9/18 members projected rate hikes
+by year-end. However, the tone was not as aggressively hawkish as feared — Warsh's
+deliberation language reflected a "data-dependent" framing rather than a firm hike
+commitment. Market interpreted this as neutral-to-mildly-hawkish; Nasdaq recovered through
+the afternoon and Nasdaq Composite closed +0.20% to ~25,870.
+
+SESSION NARRATIVE:
+  • Morning: Markets opened sharply lower on Iran re-escalation (Trump: "ceasefire over");
+    QQQ fell to session low $704.90; VIX spiked; energy sector outperformed.
+  • Midday: Partial stabilization; oil elevated but not spiking further; broad market mixed.
+  • 2:00 PM ET: FOMC June minutes — neutral/data-dependent tone triggered Nasdaq relief rally.
+  • Close: Nasdaq Composite +0.20% to ~25,870 | Dow -1.09% to ~52,348 | S&P 500 -0.28% to ~7,482.71
+    QQQ intraday range: $704.90 to $722.28 | Estimated close: ~$711.00 (+0.22% from $709.43)
+
+KEY MARKET DATA (July 8, 2026):
+  S&P 500: -0.28% to ~7,482.71 | Nasdaq Composite: +0.20% to ~25,870
+  Dow Jones: -1.09% to ~52,348 | QQQ: ~$711.00 est. (+0.22%)
+  SPY: ~$744.66 est. (-0.28%) | VIX: ~17.50 est.
+  Brent crude: ~+5% to ~$78 | WTI: ~+5.4% to ~$73
+  Iran: Ceasefire declared "OVER" by Trump at NATO summit. US-Iran exchanged overnight strikes.
+  Note: Prices are estimates based on search data; to be confirmed.
+
+GATE STATUS (End of Day):
+  QQQ: ~$711.00 est. — ~$24 below $735 gate (17th consecutive session below gate)
+
+TOMORROW (THU JUL 9) — MORNING VALIDATION 8:45 AM CT:
+  PepsiCo earnings (PEP) before open — minor direct QQQ impact.
+  Iran situation remains acute — watch for overnight strikes or ceasefire signal.
+  Bear puts scenario elevated if QQQ gaps below $690 AND VIX > 20 (mirrors T001-T002).
+  Standard bull gate ($735) remains ~$24 away; no near-term catalyst to close gap.
+
+STAND DOWN RECORD: 17 consecutive sessions (Jun 23 to Jul 8 inclusive). Account $15,710.`
     },
     {
         date: '2026-07-07',
