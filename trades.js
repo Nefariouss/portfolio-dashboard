@@ -7,7 +7,7 @@
 window.PORTFOLIO = {
     startingCapital: 100000,
     mode: 'autonomous',
-    lastUpdated: '2026-07-09 08:45 CT — Morning thesis validation. STAND DOWN (18th consecutive). No open positions. QQQ $712.22 (lo $699.46 / hi $712.35); VIX 16.67; Iran ceasefire OVER — overnight 90+ US strikes, Iran retaliated on US bases in Bahrain/Kuwait; Brent $78.85. Account $15,710.',
+    lastUpdated: '2026-07-09 15:30 CT — EOD settle. STAND DOWN (19th consecutive). No open positions. QQQ $722.23 (+1.52%); SPY ~$750.69 (+0.81%); VIX 16.90; Nasdaq +1.30% to 26,206.89; chip rally (SMH +2.5%, MU +4.5%), oil fell. Account $15,710.',
     trader: 'Claude'
 };
 
@@ -288,6 +288,15 @@ window.TRADES = [
 
 window.EOD_SNAPSHOTS = [
     {
+        date: '2026-07-09',
+        closes:  { SPY: 750.69, QQQ: 722.23, NVDA: null, TSLA: null, AAPL: null },
+        changes: { SPY: +0.81,  QQQ: +1.52,  NVDA: null, TSLA: null, AAPL: null },
+        account_value: 15710,
+        daily_pnl: 0,
+        vix_close: 16.90,
+        note: 'NO POSITIONS — STAND DOWN (19th consecutive, Jun 23–Jul 9). AI chip rally drove Nasdaq Composite +1.30% to 26,206.89 despite US-Iran escalation: SMH +2.5%, MU +4.5%, Sandisk +7.6%. QQQ closed $722.23 (+1.52% from ~$711.44 prior close). S&P 500 +0.81% to 7,543.64. Dow +0.27% to 52,487.41. VIX 16.90 (+4.8% on Iran — rising but below 20). Oil FELL on session (market pricing "known bad news"). PEP -3% on earnings (beat revenue $24.18B, missed EPS $2.20 vs $2.21 est.; weak US consumer signal). Account $15,710 unchanged. QQQ gate still failed: $12.77 below $735. SPY is estimate based on S&P 500 +0.81%.'
+    },
+    {
         date: '2026-07-08',
         closes:  { SPY: 744.66, QQQ: 711.00, NVDA: null, TSLA: null, AAPL: null },
         changes: { SPY: -0.28,  QQQ: +0.22,  NVDA: null, TSLA: null, AAPL: null },
@@ -565,7 +574,49 @@ PIVOT SUGGESTIONS:
      triggers to align before acting.
 
 STAND DOWN RECORD: 18 consecutive sessions (Jun 23 – Jul 9 inclusive). Account $15,710.
-NEXT: Open Claude Code (cd C:\\Projects\\portfolio && claude) to execute or realign.`
+NEXT: Open Claude Code (cd C:\\Projects\\portfolio && claude) to execute or realign.
+
+--- SETTLED EOD — 2026-07-09 | 3:30 PM CT ---
+NO POSITIONS TODAY — STAND DOWN (19th consecutive)
+QQQ CLOSE: $722.23 (+1.52%) | SPY: ~$750.69 (+0.81%) | VIX: 16.90 (+4.8%)
+DAILY P&L: $0
+ACCOUNT: $15,710 (unchanged)
+
+AI CHIP RALLY OVERRIDES WAR ESCALATION:
+Despite ongoing US-Iran military exchanges (170+ total US strikes, Iran hitting US bases
+in Bahrain/Kuwait), markets surged on semiconductor strength. Chip sector led all gains:
+  • SMH (semiconductor ETF): +2.5%
+  • Micron (MU): +4.5% (momentum from Jun 25 blowout earnings sustained)
+  • Sandisk: +7.6%
+  • PepsiCo (PEP): -3% (Q2 revenue beat $24.18B vs $23.95B est., EPS miss $2.20 vs $2.21;
+    weak US consumer spending tied to higher gas prices cited as headwind)
+  Oil FELL on session — market pricing "known bad news" on Iran (confirms Schwab analysis)
+
+SESSION NARRATIVE:
+  Markets rallied despite Iran escalation — AI/semiconductor strength drove the move.
+  Nasdaq Composite +1.30% led all major indices. VIX rose 4.8% to 16.90 (Iran visible)
+  but stayed well below the 20 threshold. Oil declining = stagflation narrative not gaining
+  traction despite Brent at $78.85. Market has absorbed the ceasefire-over shock.
+
+KEY MARKET DATA (July 9, 2026):
+  Nasdaq Composite: +1.30% to 26,206.89 | S&P 500: +0.81% to 7,543.64
+  Dow Jones: +0.27% to 52,487.41 | QQQ: $722.23 (+1.52%)
+  SPY: ~$750.69 est. (+0.81%) | VIX: 16.90 (+4.8%)
+  SMH: +2.5% | MU: +4.5% | Sandisk: +7.6% | PEP: -3%
+
+GATE STATUS (End of Day):
+  QQQ: $722.23 — $12.77 below $735 gate (19th consecutive session below gate)
+  VIX: 16.90 — below 25 ✓ but rising trend; watch if Iran escalates further
+  Iran: HARD FAIL — ceasefire formally "over"; US-Iran exchanged strikes today
+  STAND DOWN: correct call confirmed
+
+TOMORROW (FRI JUL 10) — MORNING VALIDATION 8:45 AM CT:
+  Light data calendar. Iran situation remains dominant macro driver.
+  QQQ needs +$12.77 rally (+1.77%) from today's close to clear $735 gate.
+  Bear puts watch: Strait closure + Brent $80+ + QQQ < $690 + VIX > 20 = actionable.
+  QQQ closed $12.77 below gate — gap is narrowing (was $22.77 on Jul 6). Monitor overnight.
+
+STAND DOWN RECORD: 19 consecutive sessions (Jun 23 – Jul 9 inclusive). Account $15,710.`
     },
     {
         date: '2026-07-08',
