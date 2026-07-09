@@ -7,7 +7,7 @@
 window.PORTFOLIO = {
     startingCapital: 100000,
     mode: 'autonomous',
-    lastUpdated: '2026-07-08 15:30 CT — EOD settle. STAND DOWN (17th consecutive). No open positions. QQQ ~$711.00 est. (+0.22%); SPY ~$744.66 est. (-0.28%); VIX ~17.50 est. FOMC June minutes neutral/not-as-hawkish-as-feared; Nasdaq recovered to close green. Iran ceasefire declared "over" by Trump overnight. Account $15,710.',
+    lastUpdated: '2026-07-09 08:45 CT — Morning thesis validation. STAND DOWN (18th consecutive). No open positions. QQQ $712.22 (lo $699.46 / hi $712.35); VIX 16.67; Iran ceasefire OVER — overnight 90+ US strikes, Iran retaliated on US bases in Bahrain/Kuwait; Brent $78.85. Account $15,710.',
     trader: 'Claude'
 };
 
@@ -471,6 +471,102 @@ window.EOD_SNAPSHOTS = [
 // ═══════════════════════════════════════════════════════════════
 
 window.DAILY_NOTES = [
+    {
+        date: '2026-07-09',
+        note: `PRE-MARKET BRIEF — THURSDAY JULY 9 | 8:45 AM CT
+Q3 WEEK 2 — US-IRAN WAR ESCALATION DAY 2
+
+ACCOUNT STATUS:
+  Account value: $15,710 (unchanged — STAND DOWN 17 consecutive sessions Jun 23–Jul 8)
+  Core budget (65%): $10,212 | Lottery (20%): $3,142 | Buffer (15%): $2,357 (NEVER TOUCH)
+  NOTE: Account at effective buffer level. ~3 core contracts max at ~$3.50 ATM premium.
+        Lottery impractical at this account size.
+
+══════════════════════════════════════════════════════
+IRAN MILITARY ESCALATION — DAY 2 (OVERNIGHT JUL 8-9)
+══════════════════════════════════════════════════════
+
+The ceasefire remains formally "OVER" per Trump's Jul 8 declaration. Overnight activity:
+
+  • US CENTCOM launched a second wave of strikes hitting 90+ additional Iranian targets
+    (air defense systems, command & control, coastal radar, anti-ship missile sites)
+    — total US strikes in two days: 170+ Iranian targets hit
+  • Iran (IRGC) struck 85 US military targets across Bahrain and Kuwait in retaliation
+  • CNN live blog: "US-Iran ceasefire crumbles as fresh strikes rock Middle East"
+  • No de-escalation signals from either side as of 8:45 AM CT
+
+OIL & MARKET IMPACT:
+  Brent crude: $78.85 (third straight session up; approaching $80 critical threshold)
+  Schwab open: "Ceasefire on Ice: Widespread Losses as Oil Climbs"
+  QQQ: opened $714.11, dipped to session low $699.46, recovered to ~$712.22
+  The $699.46 session low is within $9.46 of the $690 bear-put trigger threshold
+
+PEPSI EARNINGS (PEP, before open):
+  Revenue beat ($24.18B vs $23.95B est.) | EPS miss ($2.20 vs $2.21 est., one cent)
+  North American food/beverage weakness offset by international. Minor negative, not
+  a material QQQ mover.
+
+MARKET ANOMALY:
+  TheStreet headline: "Nasdaq rises as U.S.-Iran conflict escalates" — market appears to
+  be pricing in "known bad news" on the Iran front. VIX declining despite the war
+  escalation (16.67, down -1.36% on session) suggests the market already absorbed the
+  ceasefire-over shock from yesterday and is not panicking further.
+
+--- THESIS VALIDATION | 8:45 AM CT ---
+QQQ: $712.22 (range $699.46–$712.35; opened $714.11) | VIX: 16.67 (-1.36%) | SPY: $745.40 (+0.10%)
+
+CONDITIONS:
+  [FAIL] QQQ > $735 — actual: $712.22 ($22.78 below gate; 18th consecutive session below $735)
+  [PASS] VIX < 25 — actual: 16.67 (anomalously contained; falling despite war escalation)
+  [CRITICAL FAIL] Iran deal intact — BROKEN: ceasefire "OVER" since Jul 8; overnight Jul 8–9
+    US struck 90+ additional Iranian targets; Iran retaliated on 85 US military sites in
+    Bahrain/Kuwait; Brent +3 straight sessions to $78.85; Strait re-closure risk HIGH
+  [MARGINAL PASS] Market trending up — SPY $745.40 (+0.10% from ~$744.66 est. prior close);
+    QQQ recovered from $699.46 session low to $712.22; Nasdaq slightly green despite oil spike
+
+VERDICT: STAND DOWN
+
+REASONING: Two thesis gates fail. QQQ is $22.78 below the $735 threshold for the 18th
+consecutive session with no catalyst today to bridge that gap. The Iran condition is a hard
+structural fail: ceasefire is not "fragile" — it is formally declared over, with second-day
+US military strikes hitting 90 additional Iranian targets overnight and Iran retaliating
+against US bases in Bahrain and Kuwait. Brent at $78.85 is approaching the $80 level where
+stagflation fears reinstate the FOMC rate-hike narrative and compress QQQ multiples. VIX at
+16.67 (sole anomaly — declining despite war) and SPY marginally green cannot override two
+structural failures. STAND DOWN is mandatory.
+
+BEAR PUTS WATCH — APPROACHING TRIGGER THRESHOLDS:
+  All four T001-T002-style bear triggers are close but NOT at actionable levels today:
+    □ Strait formally re-closed — NOT YET (risk HIGH, no official closure announcement)
+    □ Brent breaks above $80 — NOT YET ($78.85; only $1.15 away; third up day)
+    □ VIX spikes above 20-22+ — NOT THERE (16.67; anomalously low given war scale)
+    □ QQQ breaks below $690 — NOT THERE ($699.46 session low = within $9.46 of trigger)
+  None of the four are simultaneously at actionable levels. But the overnight escalation
+  pattern (170+ total US strikes in two days, Iran hitting US military bases) suggests a
+  single additional escalatory event (formal Strait closure, Brent $80+) could push all
+  four into range.
+
+PIVOT SUGGESTIONS:
+  1. BEAR PUTS IMMINENT — WATCH FOR TRIGGER (FRIDAY JUL 10 OR NEXT WEEK): If Iran formally
+     announces Strait closure AND Brent breaks $80 AND QQQ closes below $700 today, the
+     T001-T002 bear playbook becomes actionable for Friday or early next week. Thesis: FOMC
+     hike narrative reinstated (oil $80+ = inflation = Warsh forced to act) + geopolitical risk
+     premium expanding. Strike: QQQ ATM put. Size: ~3 contracts ($10,212 core). Skip lottery —
+     account too small. Invalidation: QQQ reclaims $710 within 30 min of entry.
+  2. WATCH QQQ CLOSE TODAY — If QQQ closes ABOVE $710 despite the escalation and oil spike,
+     the market has fully priced in the Iran conflict. The next directional catalyst is then
+     a ceasefire signal. In that scenario, any formal de-escalation announcement gaps QQQ toward
+     $720–$725, still $10–$15 short of the $735 bull call gate — but worth monitoring as a
+     setup for next week. The $699.46 session low not being retested is the key indicator.
+  3. DO NOT ENTER ON INTRADAY NOISE — VIX at 16.67 with a war escalating is anomalously low;
+     options premiums are NOT inflated in either direction. Entering puts into a low-VIX,
+     partial-recovery session is risky — the market may be signaling exhaustion of the downside
+     move, not confirmation of continued selling. Standard protocol: wait for all four bear
+     triggers to align before acting.
+
+STAND DOWN RECORD: 18 consecutive sessions (Jun 23 – Jul 9 inclusive). Account $15,710.
+NEXT: Open Claude Code (cd C:\\Projects\\portfolio && claude) to execute or realign.`
+    },
     {
         date: '2026-07-08',
         note: `PRE-MARKET BRIEF — WEDNESDAY JULY 8 | 8:45 AM CT
