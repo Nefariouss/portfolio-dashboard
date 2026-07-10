@@ -7,7 +7,7 @@
 window.PORTFOLIO = {
     startingCapital: 100000,
     mode: 'autonomous',
-    lastUpdated: '2026-07-10 08:45 CT — Morning thesis validation. STAND DOWN (20th consecutive). QQQ $723.23 ($11.77 below $735 gate); VIX 16.58; Iran ceasefire formally OVER (US struck South Pars overnight); Strait at 39% normal traffic; SK Hynix IPO day; 10yr yield 4.6%. Account $15,710.',
+    lastUpdated: '2026-07-10 15:30 CT — EOD settlement. No positions (21st consecutive STAND DOWN). QQQ $719.01 (-0.45%); SPY ~$753.84 est. (+0.42%); VIX 15.84 (-6.3%). SK Hynix debuted +13%. Iran ceasefire "over" — Qatari mediation ongoing. Gate fails: QQQ $15.99 below $735. Account $15,710.',
     trader: 'Claude'
 };
 
@@ -287,6 +287,15 @@ window.TRADES = [
 // ═══════════════════════════════════════════════════════════════
 
 window.EOD_SNAPSHOTS = [
+    {
+        date: '2026-07-10',
+        closes:  { SPY: 753.84, QQQ: 719.01, NVDA: null, TSLA: null, AAPL: null },
+        changes: { SPY: +0.42,  QQQ: -0.45,  NVDA: null, TSLA: null, AAPL: null },
+        account_value: 15710,
+        daily_pnl: 0,
+        vix_close: 15.84,
+        note: 'NO POSITIONS — STAND DOWN (21st consecutive, Jun 23–Jul 10). SK Hynix (SKHY) debuted on Nasdaq at $170 (priced $149), closing +13% — largest foreign IPO in US history ($26.5B). Chip-sector bid (MU, NVDA, AMD) but broad market gains modest. S&P 500 +0.42% to 7,575.39; Nasdaq Composite +0.29% to 26,281.61; Dow +0.29% to 52,637.01. QQQ -0.45% to $719.01 (range $711.97–$724.23) — Nasdaq 100 mega-caps lagged smaller-cap tech/composite gains. VIX 15.84 (-6.3%). QQQ gate: $719.01, $15.99 below $735. Iran ceasefire formally "over" per Trump; US struck South Pars gas infrastructure overnight; Strait at 39% normal. Qatari diplomats traveling to Tehran — weekend diplomatic window forming. Account $15,710 unchanged. SPY estimate based on S&P 500 +0.42%.'
+    },
     {
         date: '2026-07-09',
         closes:  { SPY: 750.69, QQQ: 722.23, NVDA: null, TSLA: null, AAPL: null },
@@ -576,7 +585,53 @@ PIVOT SUGGESTIONS:
      the most destructive possible outcome for this account. Patience is the correct position.
 
 STAND DOWN RECORD: 20 consecutive sessions (Jun 23 – Jul 10 inclusive). Account $15,710.
-NEXT: Open Claude Code (cd C:\\Projects\\portfolio && claude) to execute or realign.`
+NEXT: Open Claude Code (cd C:\\Projects\\portfolio && claude) to execute or realign.
+
+--- SETTLED EOD — 2026-07-10 | 3:30 PM CT ---
+NO POSITIONS TODAY — STAND DOWN (21st consecutive)
+QQQ CLOSE: $719.01 (-0.45%) | SPY: ~$753.84 est. (+0.42%) | VIX: 15.84 (-6.3%)
+DAILY P&L: $0
+ACCOUNT: $15,710 (unchanged)
+
+SK HYNIX DEBUT — CHIP SECTOR LIFTS BUT QQQ LAGS:
+The anticipated SK Hynix (SKHY) catalyst fired: debuted at $170 on Nasdaq (priced $149),
+closing +13% in the largest foreign IPO in US history ($26.5B). Memory chip euphoria
+lifted MU, NVDA, AMD. However, QQQ underperformed the broader market — Nasdaq 100
+mega-caps lagged smaller-cap tech, with QQQ -0.45% vs. Composite +0.29%.
+S&P 500 led all indices at +0.42% to 7,575.39; communications and financials led gainers;
+industrials and healthcare slid.
+
+SESSION NARRATIVE:
+  Market edged higher despite ongoing US-Iran military exchanges. VIX fell 6.3% to 15.84
+  — anomalously low given active war conditions, confirming the market has fully absorbed
+  the ceasefire-over shock. Oil continued to ease (Brent ~$76.58) despite active US-Iran
+  strikes, reinforcing the "known bad news" thesis from prior sessions. Qatari diplomats
+  traveling to Tehran create a potential weekend diplomatic window. Mojtaba Khamenei's
+  non-appearance at his father's funeral remains unexplained — key succession uncertainty.
+
+KEY MARKET DATA (July 10, 2026):
+  S&P 500: +0.42% to 7,575.39 | Nasdaq Composite: +0.29% to 26,281.61
+  Dow Jones: +0.29% to 52,637.01 | QQQ: $719.01 (-0.45%, range $711.97–$724.23)
+  SPY: ~$753.84 est. (+0.42%) | VIX: 15.84 (-6.3%)
+  SK Hynix (SKHY): +13% debut (priced $149, opened $170)
+  Brent crude: ~$76.58 (easing; oil declining despite ongoing Iran-US strikes)
+  Iran: Ceasefire "over" per Trump (Jul 8); US struck South Pars overnight; Qatari mediation ongoing
+
+GATE STATUS (End of Day):
+  QQQ: $719.01 — $15.99 below $735 gate (21st consecutive session below gate)
+  VIX: 15.84 — below 25 ✓ (falling; anomalously contained vs. active war)
+  Iran: HARD FAIL — ceasefire formally "over"; US struck South Pars gas infrastructure
+  STAND DOWN: correct call confirmed
+
+WEEKEND WATCH (CRITICAL BINARY — MON JUL 13):
+  Qatari diplomatic mission to Tehran is the highest-priority catalyst for Monday open.
+  If Mojtaba emerges publicly + Qatari mediation yields a ceasefire re-affirmation,
+  QQQ could gap $10–15 toward $730–734 on relief — still $1–5 short of $735 gate.
+  A full ceasefire + Strait reopening announcement could push QQQ through $735, potentially
+  setting up the first gate PASS in 22 sessions. Monitor Sunday night for any announcement.
+  Bear puts watch: formal Strait closure + Brent $80+ + QQQ < $690 + VIX > 20 = setup.
+
+STAND DOWN RECORD: 21 consecutive sessions (Jun 23 – Jul 10 inclusive). Account $15,710.`
     },
     {
         date: '2026-07-09',
