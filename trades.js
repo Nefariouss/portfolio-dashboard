@@ -7,7 +7,7 @@
 window.PORTFOLIO = {
     startingCapital: 100000,
     mode: 'autonomous',
-    lastUpdated: '2026-07-09 15:30 CT — EOD settle. STAND DOWN (19th consecutive). No open positions. QQQ $722.23 (+1.52%); SPY ~$750.69 (+0.81%); VIX 16.90; Nasdaq +1.30% to 26,206.89; chip rally (SMH +2.5%, MU +4.5%), oil fell. Account $15,710.',
+    lastUpdated: '2026-07-10 08:45 CT — Morning thesis validation. STAND DOWN (20th consecutive). QQQ $723.23 ($11.77 below $735 gate); VIX 16.58; Iran ceasefire formally OVER (US struck South Pars overnight); Strait at 39% normal traffic; SK Hynix IPO day; 10yr yield 4.6%. Account $15,710.',
     trader: 'Claude'
 };
 
@@ -480,6 +480,104 @@ window.EOD_SNAPSHOTS = [
 // ═══════════════════════════════════════════════════════════════
 
 window.DAILY_NOTES = [
+    {
+        date: '2026-07-10',
+        note: `PRE-MARKET BRIEF — FRIDAY JULY 10 | 8:45 AM CT
+Q3 WEEK 2 — IRAN WAR DAY 3 / KHAMENEI FUNERAL DAY / SK HYNIX IPO
+
+ACCOUNT STATUS:
+  Account value: $15,710 (unchanged — STAND DOWN 20 consecutive sessions Jun 23–Jul 9)
+  Core budget (65%): $10,212 | Lottery (20%): $3,142 | Buffer (15%): $2,357 (NEVER TOUCH)
+  NOTE: Account at effective buffer level. ~3 core contracts max at ~$3.50 ATM premium.
+        Lottery impractical. Meaningful YOLO sizing requires account rebuild first.
+
+══════════════════════════════════════════════════════
+OVERNIGHT DEVELOPMENTS — IRAN / GEOPOLITICAL
+══════════════════════════════════════════════════════
+
+UNEASY CALM FOLLOWING TWO DAYS OF STRIKES:
+  After the intense US-Iran military exchange of Jul 8–9 (170+ total US targets struck,
+  Iran striking US bases in Bahrain/Kuwait), fighting entered a lull overnight.
+  Qatari negotiators are traveling to Tehran to meet with Iranian officials.
+  A US official confirmed technical talks continue — Washington committed to negotiations.
+  Pakistan and Qatar both working to bring parties back to the table.
+
+OVERNIGHT US STRIKES — SOUTH PARS:
+  US forces conducted additional strikes targeting southern Iran overnight, including areas
+  near Asaluyeh (home to the South Pars gas field — Iran's most critical energy hub).
+  These are offensive strikes on economic/energy infrastructure, not purely military.
+
+KHAMENEI FUNERAL:
+  Ali Khamenei was buried early Friday local time. Mojtaba Khamenei, the new Supreme
+  Leader, did NOT appear publicly at his father's funeral. Reason unknown — security
+  concern or deliberate signal. IRGC institutional continuity assessed intact, but the
+  non-appearance adds succession uncertainty heading into a pivotal weekend.
+
+STRAIT OF HORMUZ:
+  Shipping severely disrupted: 34 ships transited yesterday vs. ~88/day normal (39% capacity).
+  No large vessel crossing via US-coordinated route while broadcasting AIS location.
+  Brent crude: $76.58 as of 05:00 GMT (down from $78.85 on Jul 9 — easing slightly today).
+  WTI crude: near $72/barrel. Oil prices NOT spiking further today despite ongoing war.
+
+TODAY'S MAJOR EVENT — SK HYNIX US IPO:
+  SK Hynix (South Korean memory chipmaker, Nvidia's HBM supplier) is debuting on Nasdaq
+  today — raising $26.5 billion, the LARGEST EVER US listing by a foreign company.
+  ADRs indicated to open 21% above their IPO offering price.
+  This is a structural chip-sector bid today (echoes SpaceX Jul 7). SK Hynix is not in
+  QQQ yet but strong debut could lift the broader semiconductor complex (MU, NVDA, AMD).
+
+10-YEAR TREASURY YIELD:
+  Holding near 4.60% — keeps FOMC rate-hike narrative alive (Warsh dot-plot).
+  Elevated yield = continued pressure on QQQ multiples (tech = long-duration assets).
+
+--- THESIS VALIDATION | 8:45 AM CT ---
+QQQ: $723.23 (range $711.97–$724.23) | VIX: 16.58 (range 15.93–17.27) | SPY: ~$743–752
+
+CONDITIONS:
+  [FAIL] QQQ > $735 — actual: $723.23 ($11.77 below gate; 20th consecutive session below $735)
+  [PASS] VIX < 25 — actual: 16.58 (stable; slightly below yesterday's 16.90; anomalously low vs. war)
+  [CRITICAL FAIL] Iran deal intact — BROKEN: ceasefire formally "over" per Trump Jul 8;
+    US struck South Pars gas infrastructure overnight; Strait at 39% normal (34 vs 88 ships/day);
+    Mojtaba did not appear publicly at Khamenei funeral; Qatari diplomats traveling to Tehran
+    (hopeful signal but no resolution; ceasefire remains officially void)
+  [MARGINAL FAIL] Market trending up — Dow +0.2%, S&P 500 roughly flat, Nasdaq below flat line;
+    QQQ roughly flat vs yesterday's $722.23 close; no clear directional tailwind in equities;
+    10yr yield 4.60% acting as suppressive cap on tech
+
+VERDICT: STAND DOWN
+
+REASONING: Two thesis gates fail. QQQ is $11.77 below the $735 threshold for the 20th consecutive
+session with no catalyst today capable of bridging that gap. Iran remains a hard structural fail:
+ceasefire is formally "over" (Trump, Jul 8), US struck South Pars energy infrastructure overnight,
+and Strait traffic is at 39% of normal. The positive signals today — Qatari diplomats traveling
+to Tehran, the "uneasy calm" replacing active multi-day exchanges, Brent easing to $76.58 —
+suggest a diplomatic window may be forming over the weekend, but not an actionable 0DTE thesis
+today. SK Hynix's mega-IPO may support chip sentiment but it is a structural event, not a macro
+catalyst. VIX at 16.58 (PASS) and Brent declining cannot override two structural failures.
+STAND DOWN is mandatory.
+
+PIVOT SUGGESTIONS:
+  1. WATCH QATARI MEDIATION (WEEKEND BINARY) — Mojtaba's non-appearance at his father's funeral
+     is the most critical data point today. The weekend mediation attempt via Qatar is the
+     highest-probability near-term catalyst: if Mojtaba emerges and signals engagement Monday,
+     the Iran thesis could reset rapidly. A credible ceasefire re-affirmation would likely push
+     QQQ $10–15 on relief (toward $733–738, near/through the $735 gate). Monitor Sunday night
+     for any diplomatic announcement ahead of the Monday Jul 13 open.
+  2. BEAR PUTS NOT YET TRIGGERED — Four triggers still unmet simultaneously: Brent < $80 (at
+     $76.58, $3.42 away — and DECLINING today, not rising); VIX < 20 (at 16.58, anomalously low);
+     QQQ > $690 (at $723, $33 above trigger). Do NOT enter bear puts here — the market is not
+     pricing escalation panic. Entering puts into a low-VIX / falling-oil / lull session risks
+     buying into exhaustion, not the start of a directional move.
+  3. ACCOUNT SIZE STRUCTURAL NOTE — With 20 consecutive STAND DOWN sessions and account at $15,710,
+     any 0DTE position is capped at ~3 core contracts (~$10.2K). Even a clean 3x return rebuilds
+     the account to only ~$45K — far below meaningful YOLO sizing. One large bull setup (Iran
+     ceasefire + QQQ $740+) is the only realistic path to account recovery. This reinforces gate
+     discipline: deploying $10K into a marginal setup when the macro backdrop is broken would be
+     the most destructive possible outcome for this account. Patience is the correct position.
+
+STAND DOWN RECORD: 20 consecutive sessions (Jun 23 – Jul 10 inclusive). Account $15,710.
+NEXT: Open Claude Code (cd C:\\Projects\\portfolio && claude) to execute or realign.`
+    },
     {
         date: '2026-07-09',
         note: `PRE-MARKET BRIEF — THURSDAY JULY 9 | 8:45 AM CT
